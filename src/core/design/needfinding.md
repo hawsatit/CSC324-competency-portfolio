@@ -13,6 +13,8 @@
 - I created interview questions that would help answer questions about the needs of our program.
 - Direct quotes from the interview support the identified needs.
 - The interviews shifted the project goals toward displaying ways to recycle, things to recycle, and instructions/directions.
+- Users told us a "why recycle" page wasn't really necessary: if they were already on the site, they were already looking to recycle.
+- Ultimately, it helped us identify the key gap, which was the lack of knowledge about where and how to recycle.
 
 ## My contribution
 

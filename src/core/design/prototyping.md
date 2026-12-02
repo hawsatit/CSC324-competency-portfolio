@@ -8,6 +8,7 @@
 
 ## Evidence of mastery
 
+- **Design questions:** We wanted to see which buttons users would click, and what search queries they might enter.
 - I designed the prototype of our main and results pages.
 - I took our prototype to interviews to see what I can change to make it easier to use.
 - The prototype allowed us to see the importance of the sizing of different elements so users can know what to click and do.

@@ -24,9 +24,9 @@
 
 # Part II: Advanced Competencies
 
-- [Advanced 1: Design](advanced/design.md)
+- [Advanced 1: Design — Gestalt Principles](advanced/design.md)
 - [Advanced 2: Testing with Playwright](advanced/testing-playwright.md)
-- [Advanced 3: Advanced Product Needfinding](advanced/product-needfinding.md)
+- [Advanced 3: Development — Linting](advanced/development-linting.md)
 
 # Part III: Engineering Quality
 

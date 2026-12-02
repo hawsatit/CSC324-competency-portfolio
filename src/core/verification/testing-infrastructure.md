@@ -11,6 +11,7 @@
 - These tests are automated into our GitHub workflow so they run with every pull request.
 - We see the errors and are able to fix them before we merge.
 - This prevents us from merging branches that produce errors.
+- **A time the testing infrastructure saved us work:** Our GitHub workflow caught that tools could not be installed in our VM because it was out of space. The workflow tried to download those tools and failed, which quickly surfaced the issue. This led us to communicate with each other and identify a larger underlying problem: we kept using unnecessary space on the VM and had to clear it every now and then.
 
 ## My contribution
 

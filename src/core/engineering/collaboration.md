@@ -9,7 +9,8 @@
 ## Evidence of mastery
 
 - We were able to split up our work and coordinate so that everything was able to work together.
-- We had to resolve some differences in our code, but we were able to do that pretty quickly.
+- **Resolving a bug:** We had to resolve differences in how data was stored and pulled from the backend so it was usable in the frontend, but we were able to do that pretty quickly.
+- **Filing a pull request:** When I opened a pull request after implementing the workflow tests on GitHub, I was getting errors. Initially I thought something was wrong with my code, but we later discovered that a tool could not be downloaded in the VM because of space issues. I communicated with Rex and Keely to free up space, and after resolving that, the tests passed.
 - We all took responsibility for our own parts, and when we needed help or had issues, we brought them up and resolved them.
 
 ## My contribution

@@ -1,4 +1,4 @@
-# Advanced Competency 1: Design
+# Advanced Competency 1: Design — Implementation of Gestalt Principles
 
 **Artifact:** The website design
 

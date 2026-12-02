@@ -11,6 +11,10 @@
 - The mind map helped organize our thoughts to identify themes, worst possible idea helped us brainstorm a bunch of things not to do, and sketch storm helped us come up with design possibilities for the UI.
 - For UI design, we took our main goals from the brainstorm and came up with sketches that highlight the main features we think are the most important.
 - We ended up with the final UI design that we think will be most effective.
+- **Must-have features from ideation:**
+  - Identification of where certain materials need to go
+  - Instructions on how to recycle them
+  - Locations of where to recycle them
 
 ## My contribution
 

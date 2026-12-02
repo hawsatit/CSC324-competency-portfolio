@@ -11,6 +11,8 @@
 - We put down the tasks we wanted to do, were working on, and completed.
 - We get an email notification every time something is resolved.
 - We were also able to see the issues that arise, and ways to work around them (commands to run).
+- **How well did we follow through?** I often found myself not really using the board because it wasn't part of my own workflow, which is something I could work on. Keely used it a lot, and it was very helpful to get email notifications whenever he made changes to the project.
+- **What got in the way?** Mostly a lack of time to sit down and think about the workflow I wanted to use — I just wanted to get the project done. With more time, I could use it more to stay organized.
 
 ## My contribution
 

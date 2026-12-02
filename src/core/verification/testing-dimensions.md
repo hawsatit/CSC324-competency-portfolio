@@ -18,6 +18,10 @@
 - **Testing strategies:** I used unit tests with mock data to test the API functions and React hooks. I also used React Testing Library to test how `useApi` handles asynchronous requests.
 - **Normal behavior, edge cases, and failure conditions:** I tested normal searches, empty queries, different capitalization, and searches with no results. I also tested invalid item IDs and failed API requests to make sure errors are handled correctly.
 - **Evidence that tests work:** I used `expect()` to check whether the actual results matched what I expected. I also tested whether `useApi` updates its loading state correctly and ignores old results when a new search is made. I also used React Testing Library to check whether `useApi` correctly handles loading data, successful requests, and errors.
+- **Code not covered by tests, and why:**
+  - We didn't have actual data available at the time, so we had to use mock data.
+  - Because we were working in parallel, we weren't always sure what stage our groupmates were at or whether there would be compatibility issues, so we tested our individual components first.
+  - I implemented Playwright end-to-end tests to address these gaps for my advanced competencies (see [Advanced 2](../../advanced/testing-playwright.md)).
 
 ## My contribution
 

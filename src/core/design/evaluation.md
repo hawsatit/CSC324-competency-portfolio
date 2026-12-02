@@ -11,6 +11,7 @@
 - We used our prototype and guided people through it.
 - I interviewed and took notes.
 - This allowed me to identify what features users think are important, and what buttons they would click.
+- **Main point for future development:** the importance of design that makes it obvious which buttons to click to navigate to the desired page/menu (e.g. we should make the button on the results card larger, so users know to click it to go to the location).
 
 ## My contribution
 
