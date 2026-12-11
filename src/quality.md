@@ -26,56 +26,15 @@
 
 Comments explain *why* the code does something, not just what it does.
 
-```ts
-// Runs an async API call and returns { data, error, loading }.
-// `key` says what's being loaded (e.g. the search query); when it changes the
-// call runs again, and we're "loading" until a result for the new key arrives.
-export default function useApi<T>(load: () => Promise<T>, key: unknown): ApiResult<T> {
-    const [result, setResult] = useState<{ key: unknown, data: T | null, error: Error | null }>(
-        { key: undefined, data: null, error: null },
-    )
-
-    useEffect(() => {
-        let cancelled = false
-        load().then(
-            data => { if (!cancelled) setResult({ key, data, error: null }) },
-            (error: Error) => { if (!cancelled) setResult({ key, data: null, error }) },
-        )
-        // Ignore a slow response that arrives after the user searched again.
-        return () => { cancelled = true }
-        // `load` is a new function every render, so only re-run when `key` changes.
-        // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [key])
-    ...
-}
-```
+![useApi.ts with comments explaining the cancelled flag](images/code-useapi.png)
 
 The comment shows why `cancelled = true` is needed.
 
-```ts
-// Automatically focus the main content area when navigating to a new page.
-// Allows screen reader users to be immediately aware of the new content tabbing navigation again.
-export default function FocusOnNavigate() {
-    const { pathname } = useLocation()
-    const first = useRef(true)
-
-    useEffect(() => {
-        if (first.current) { first.current = false; return }
-        document.getElementById('main')?.focus()
-        // `pathname` isn't read inside, but it's the trigger: run again on every page change.
-        // oxlint-disable-next-line react/exhaustive-effect-dependencies
-    }, [pathname])
-
-    return null
-}
-```
+![FocusOnNavigate.tsx with a one-line lint disable and its reason](images/code-focus-on-navigate.png)
 
 The comment explains that the lint rule is turned off for one line only, with the reason, not across the whole file. The linter still protects everything else.
 
-```ts
-// Starting points for people who don't know what to search (our "Brandon" persona).
-const COMMON = ['Soda can', 'Pizza box', 'Glass', 'Amazon package', 'Batteries']
-```
+![HomePage.tsx COMMON searches with a comment linking it to the Brandon persona](images/code-common-searches.png)
 
 The comment explains a design choice and ties it back to a needfinding persona.
 

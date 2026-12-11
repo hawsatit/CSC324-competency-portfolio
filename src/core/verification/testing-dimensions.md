@@ -27,18 +27,9 @@
 
 The frontend tests had **91% line coverage**. The Leaflet map needs a real browser to draw, so the unit tests use a stand-in; the end-to-end tests open the real map.
 
-| File | % Stmts | % Branch | % Funcs | % Lines | Uncovered lines |
-|---|---|---|---|---|---|
-| **All files** | 88.63 | 82.45 | 89.04 | 91.42 | |
-| `src/api/index.ts` | 78.18 | 70 | 87.5 | 86.11 | 12–14, 63–64 |
-| `src/api/useApi.ts` | 100 | 87.5 | 100 | 100 | 22 |
-| `src/api/useCenters.ts` | 80 | 100 | 100 | 100 | |
-| `src/components/CenterCard.tsx` | 100 | 84.21 | 100 | 100 | 13–14, 26 |
-| `src/components/CenterMap.tsx` | 15.38 | 0 | 0 | 16.66 | 13–45 |
-| `src/components/ResultCard.tsx` | 93.33 | 88.88 | 100 | 100 | 13, 28–33 |
-| `src/pages/ResultsPage.tsx` | 100 | 95.45 | 100 | 100 | 10 |
-| All other components, pages, hooks and data files | 100 | 97.95–100 | 100 | 100 | |
+![Vitest coverage report: 88.63% statements, 82.45% branches, 89.04% functions, 91.42% lines overall](../../images/coverage.png)
 
+## My contribution
 
 I did the front end tests.
 
