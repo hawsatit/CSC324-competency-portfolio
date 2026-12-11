@@ -1,10 +1,8 @@
 # 3.4 Evaluation
 
-**Artifact:** [`HeuristicEval.md`](https://github.com/grinnell-csc324-fall-2026/recycling/blob/main/docs/HeuristicEval.md)
-
 ## Context and purpose
 
-- We wanted to see users interact with our website and get feedback on improvements.
+- We had the MVP, and I used it to see how users interacted with the website, as well as to ask for feedback.
 
 ## Evidence of mastery
 
@@ -21,11 +19,24 @@
 **Main points for future development:**
 
 - The importance of design that makes it obvious which buttons to click to navigate to the desired page/menu (e.g. we should make the button on the results card larger, so users know to click it to go to the location).
+- They also thought the website was very bland.
+- They said it was important to actually have items in the database if they are clickable "common searches".
+- They also said the On Campus page had a lot of repetitive info.
+
+**Old design:**
+
+![Old home page design: plain search box, common searches, and two cards](../../images/eval-old-design.png)
+
+**New design:**
+
+![New home page hero: "Keep Grinnell Sustainable" over an illustration of campus](../../images/eval-new-design-1.png)
+
+![New home page search section with logo, common searches, and links to recycling centers and on campus](../../images/eval-new-design-2.png)
 
 ## My contribution
 
-I used our wireframe prototype and conducted an interview.
+I did the interview.
 
 ## Reflection
 
-I think this exercise was especially useful to see what features the users would actually use. In my interview, the user mentioned that if they were already on our website, then they already have the motivation to recycle, so having information on why to recycle might not be as helpful. They also mentioned it would be more useful to quickly go through choosing the item they want to recycle and directly see the instructions, and after that, their usage of the website is over. This emphasizes the importance of ease of use, and a design that doesn't confuse the user (e.g. making certain buttons/info larger).
+I thought it was really cool to observe the user interact with the website exactly the way we envisioned it. They go in, search for the material they want, then click on the link to the map, and they are done. I thought it was good that we emphasized the ease of use and the clarity of which buttons to click on the website. I also thought it was true that the website was very bland, and the user even said it looked like it was generated with AI. Overall, I think we got a lot of valuable feedback from conducting the interviews, and it led to meaningful changes and modifications to our website.
