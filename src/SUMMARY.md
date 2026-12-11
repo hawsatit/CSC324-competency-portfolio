@@ -20,7 +20,6 @@
   - [4.2 Self-Learning](core/engineering/self-learning.md)
   - [4.3 Process](core/engineering/process.md)
   - [4.4 Collaboration](core/engineering/collaboration.md)
-  - [4.5 Professionalism](core/engineering/professionalism.md)
 
 # Part II: Advanced Competencies
 
