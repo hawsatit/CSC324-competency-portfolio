@@ -1,17 +1,26 @@
 # 3.4 Evaluation
 
-**Artifact:** We used our wireframe and Wizard of Oz prototypes to interview potential users.
+**Artifact:** [`HeuristicEval.md`](https://github.com/grinnell-csc324-fall-2026/recycling/blob/main/docs/HeuristicEval.md)
 
 ## Context and purpose
 
-- We wanted to see how people might interact with our initial interface design.
+- We wanted to see users interact with our website and get feedback on improvements.
 
 ## Evidence of mastery
 
-- We used our prototype and guided people through it.
+**Design of the user study:**
+
+- We had the user interact with the website and observed their behavior.
+- We then asked them for suggestions.
 - I interviewed and took notes.
+
+**Results:**
+
 - This allowed me to identify what features users think are important, and what buttons they would click.
-- **Main point for future development:** the importance of design that makes it obvious which buttons to click to navigate to the desired page/menu (e.g. we should make the button on the results card larger, so users know to click it to go to the location).
+
+**Main points for future development:**
+
+- The importance of design that makes it obvious which buttons to click to navigate to the desired page/menu (e.g. we should make the button on the results card larger, so users know to click it to go to the location).
 
 ## My contribution
 
