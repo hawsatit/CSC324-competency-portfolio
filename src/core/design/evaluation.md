@@ -23,6 +23,10 @@
 - They said it was important to actually have items in the database if they are clickable "common searches".
 - They also said the On Campus page had a lot of repetitive info.
 
+**Interview notes:**
+
+![Notes from the interview with Miles: the main page looks bland, he searches plastic bottle and clicks the map link, the "laptop" common search shows nothing, the On Campus instructions look repetitive, and he said the site was easy to navigate](../../images/eval-interview-notes.png)
+
 **Old design:**
 
 ![Old home page design: plain search box, common searches, and two cards](../../images/eval-old-design.png)
