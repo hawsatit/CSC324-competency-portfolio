@@ -30,6 +30,13 @@
 - **Feedback:** I thought the implementation was relatively straightforward, and I liked that Keely updated the README so other team members understood how to use the new setting.
 - **Why communication was needed:** My On Campus page needed building data before the database had it, so the backend and frontend had to agree on how buildings would be served in the meantime.
 
+### 4. Filing a pull request: UI overhaul that broke accessibility features
+
+- Run: <https://github.com/grinnell-csc324-fall-2026/recycling/actions/runs/47268992469>
+- **The work I did:** After I did the UI overhaul based on feedback from evaluation, I merged the pull request with no issues.
+- **Why communication was needed:** Keely told me that because of the overhaul, the accessibility features were not usable and needed changing.
+- **What I learned:** This could keep becoming an issue if I kept changing the UI. On future projects, I should either enable the accessibility features last, after the UI is finished, or create strict guidelines so the code stays consistent with what the accessibility features require. It also made me think about whether we could add tests based on what the accessibility features need (based on the guidelines).
+
 We all took responsibility for our own parts, and when we needed help or had issues, we brought them up and resolved them.
 
 ## My contribution
