@@ -56,3 +56,5 @@ I did the front end of the website.
 
 ## Reflection
 
+Overall, I thought this was a very cool experience, as I remembered the Gestalt principles from my psychology class, and it was interesting to see how they could be applied to the real world. I also thought it was nice to see the difference UI design makes for a website's viewers, and how it makes things easier to understand implicitly. One trade-off is that because our website is so simple, applying some of these principles might add unnecessary complexity, like adding shadows to the cards.
+
